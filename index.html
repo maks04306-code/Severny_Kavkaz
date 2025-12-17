@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+   <head>
+	 <title>Северо-Кавказский федеральный округ</title>
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.0/dist/leaflet.css"/>
+	 <script src="https://unpkg.com/leaflet@1.9.0/dist/leaflet.js"></script>
+	 <script src="https://unpkg.com/leaflet-choropleth/dist/choropleth.js"></script>
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet-groupedlayercontrol/dist/leaflet.groupedlayercontrol.min.css" />
+	 <script src="https://unpkg.com/leaflet-groupedlayercontrol/dist/leaflet.groupedlayercontrol.min.js"></script>
+
+	 <!--Подключаем библиотеку Font Awesome версия 4.7.0-->
+	 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+	 
+	 <!--Подключаем плагин Leaflet.fullscreen-->
+	 <link href="https://api.mapbox.com/mapbox.js/plugins/leaflet-fullscreen/v1.0.1/leaflet.fullscreen.css" rel="stylesheet" />
+	 <script src="https://api.mapbox.com/mapbox.js/plugins/leaflet-fullscreen/v1.0.1/Leaflet.fullscreen.min.js"></script>
+	 
+	 <!--Подключение плагина Leaflet.EasyButton-->
+	 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.css">
+	 <script src="https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.js"></script>
+	 
+	 <!-- Подключаем плагин leaflet-search -->
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet-search/dist/leaflet-search.min.css" />
+	 <script src="https://unpkg.com/leaflet-search/dist/leaflet-search.min.js"></script>
+   </head>
+   
+   <body>
+<!--Верхняя часть страницы сайта (Шапка)-->
+	  <div id = "header">
+		<!--Заголовок 1-го уровня-->
+		<h1>Северо-Кавказский Федеральный округ</h1>
+	  </div>
+	  
+	  <!--Блок содержания сайта-->
+	  <div id = "main-container">
+	  
+		<!--Блок с картой-->
+		<div id = "map-container">
+			<!--Сама карта-->
+			<div id = "map"></div>
+		</div>
+		
+		<!--Блок текста-->
+		<div id = "text-container">
+			<!--Заголовок 2-го уровня-->
+			<h2>Северо-Кавказский Федеральный округ</h2>
+			<!--Абзац-->
+			<p>
+				Северо-Кавказский Федеральный округ (СКФО) — один из восьми федеральных округов Российской Федерации. 
+				Образован указом президента РФ от 19 января 2010 года. Административный центр — город Пятигорск.
+			</p>
+			
+			<h2>Основные характеристики</h2>
+			<p>
+				Территория округа составляет 170 439 км², то есть 7,06 % от территории Российской Федерации. По населению он превосходит все остальные федеральные округа.
+				Расположен на юге европейской части Росии; Северо-Кавказский федеральный округ является наименьшим по площади федеральным округом России. По суше он граничит с Южным федеральным округом, а также с Абхазией[12], Азербайджаном, Грузией[12] и Южной Осетией[12]. С Казахстаном округ граничит только по воде.
+
+На востоке федеральный округ ограничен Каспийским морем, на юге — Главным Кавказским хребтом и границами с Грузией и Азербайджаном[13], на западе и севере — внутрироссийскими административными границами (Южный ФО). Выхода к мировому океану округ не имеет.
+			</p>
+			<p>
+				
+			</p>
+		</div>
+	  
+	  </div>
+	  
+	  <!--Нижняя часть страницы (Подвал)-->
+	  <div id = "footer">
+		Карта подготовлена студентом Андреев М.П.
+		</br> <!--Перенос строки-->
+		МИИГАиК, 2025
+	  </div>
+	  
+	 <!--Подключение скриптов Leaflet-->
+	  <script src="script.js"></script>
+
+   </body>
+</html>
